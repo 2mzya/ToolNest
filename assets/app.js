@@ -1,13 +1,22 @@
 const I18N = {
-en:{navTools:"Tools",navAbout:"About",eyebrow:"✦ FREE · BILINGUAL · NO SIGN-UP",heroTitle:"Every tool you need, in one nest.",heroSub:"26 free tools in English and Arabic — prayer times, qibla, Hijri dates, zakat, calculators, text and developer utilities. Everything runs in your browser.",searchPh:"Search tools…",noResults:"No tools match your search.",back:"← All tools",adSlot:"Advertisement",aboutEyebrow:"✦ ABOUT",aboutTitle:"Built for everyday life",aboutText:"ToolNest merges Islamic tools with calculators, text, developer and daily utilities in one fast bilingual site. No accounts, no uploads — your data stays on your device.",footerTag:"Free tools, in English and Arabic.",rights:"All rights reserved.",open:"Open tool ↗",all:"All",calculate:"Calculate",result:"Result",copy:"Copy",copied:"Copied!",clear:"Clear",city:"City",country:"Country",getTimes:"Get prayer times",loading:"Loading…",error:"Something went wrong. Check your connection and try again.",useLocation:"Use my location",amount:"Amount",from:"From",to:"To",date:"Date",convert:"Convert",generate:"Generate",start:"Start",pause:"Pause",reset:"Reset",count:"Count",tap:"Tap to count",staticRates:"Indicative static rates — check live rates before exchanging.",invalid:"Please enter valid values."},
-ar:{navTools:"الأدوات",navAbout:"حول",eyebrow:"✦ مجاني · بلغتين · بدون تسجيل",heroTitle:"كل أدواتك في مكان واحد.",heroSub:"٢٦ أداة مجانية بالإنجليزية والعربية — مواقيت الصلاة، القبلة، التاريخ الهجري، الزكاة، حاسبات وأدوات نصية وتقنية. كل شيء يعمل في متصفحك.",searchPh:"ابحث عن أداة…",noResults:"لا توجد أدوات مطابقة لبحثك.",back:"كل الأدوات ←",adSlot:"إعلان",aboutEyebrow:"✦ حول",aboutTitle:"مصمم لحياتك اليومية",aboutText:"يجمع ToolNest الأدوات الإسلامية مع الحاسبات والأدوات النصية والتقنية واليومية في موقع واحد سريع بلغتين. بدون حسابات وبدون رفع ملفات — بياناتك تبقى على جهازك.",footerTag:"أدوات مجانية بالإنجليزية والعربية.",rights:"جميع الحقوق محفوظة.",open:"افتح الأداة ↗",all:"الكل",calculate:"احسب",result:"النتيجة",copy:"نسخ",copied:"تم النسخ!",clear:"مسح",city:"المدينة",country:"الدولة",getTimes:"اعرض مواقيت الصلاة",loading:"جارٍ التحميل…",error:"حدث خطأ. تحقق من الاتصال وحاول مجددًا.",useLocation:"استخدم موقعي",amount:"المبلغ",from:"من",to:"إلى",date:"التاريخ",convert:"حوّل",generate:"إنشاء",start:"ابدأ",pause:"إيقاف مؤقت",reset:"تصفير",count:"العدد",tap:"اضغط للعد",staticRates:"أسعار استرشادية ثابتة — تحقق من الأسعار المباشرة قبل الصرف.",invalid:"يرجى إدخال قيم صحيحة."}
+en:{navTools:"Tools",navAbout:"About",eyebrow:"✦ FREE · BILINGUAL · NO SIGN-UP",heroTitle:"Every tool you need, in one nest.",heroSub:"126 free tools in English and Arabic — prayer times, qibla, Hijri dates, zakat, calculators, text and developer utilities. Everything runs in your browser.",searchPh:"Search tools…",noResults:"No tools match your search.",back:"← All tools",adSlot:"Advertisement",aboutEyebrow:"✦ ABOUT",aboutTitle:"Built for everyday life",aboutText:"ToolNest merges Islamic tools with calculators, text, developer and daily utilities in one fast bilingual site. No accounts, no uploads — your data stays on your device.",footerTag:"Free tools, in English and Arabic.",rights:"All rights reserved.",open:"Open tool ↗",all:"All",calculate:"Calculate",result:"Result",copy:"Copy",copied:"Copied!",clear:"Clear",city:"City",country:"Country",getTimes:"Get prayer times",loading:"Loading…",error:"Something went wrong. Check your connection and try again.",useLocation:"Use my location",amount:"Amount",from:"From",to:"To",date:"Date",convert:"Convert",generate:"Generate",start:"Start",pause:"Pause",reset:"Reset",count:"Count",tap:"Tap to count",staticRates:"Indicative static rates — check live rates before exchanging.",invalid:"Please enter valid values."},
+ar:{navTools:"الأدوات",navAbout:"حول",eyebrow:"✦ مجاني · بلغتين · بدون تسجيل",heroTitle:"كل أدواتك في مكان واحد.",heroSub:"١٢٦ أداة مجانية بالإنجليزية والعربية — مواقيت الصلاة، القبلة، التاريخ الهجري، الزكاة، حاسبات وأدوات نصية وتقنية. كل شيء يعمل في متصفحك.",searchPh:"ابحث عن أداة…",noResults:"لا توجد أدوات مطابقة لبحثك.",back:"كل الأدوات ←",adSlot:"إعلان",aboutEyebrow:"✦ حول",aboutTitle:"مصمم لحياتك اليومية",aboutText:"يجمع ToolNest الأدوات الإسلامية مع الحاسبات والأدوات النصية والتقنية واليومية في موقع واحد سريع بلغتين. بدون حسابات وبدون رفع ملفات — بياناتك تبقى على جهازك.",footerTag:"أدوات مجانية بالإنجليزية والعربية.",rights:"جميع الحقوق محفوظة.",open:"افتح الأداة ↗",all:"الكل",calculate:"احسب",result:"النتيجة",copy:"نسخ",copied:"تم النسخ!",clear:"مسح",city:"المدينة",country:"الدولة",getTimes:"اعرض مواقيت الصلاة",loading:"جارٍ التحميل…",error:"حدث خطأ. تحقق من الاتصال وحاول مجددًا.",useLocation:"استخدم موقعي",amount:"المبلغ",from:"من",to:"إلى",date:"التاريخ",convert:"حوّل",generate:"إنشاء",start:"ابدأ",pause:"إيقاف مؤقت",reset:"تصفير",count:"العدد",tap:"اضغط للعد",staticRates:"أسعار استرشادية ثابتة — تحقق من الأسعار المباشرة قبل الصرف.",invalid:"يرجى إدخال قيم صحيحة."}
 };
 const CATS = {
 islamic:{en:"Islamic",ar:"إسلامية"},
 calc:{en:"Calculators",ar:"حاسبات"},
 text:{en:"Text",ar:"نصوص"},
 dev:{en:"Developer",ar:"تقنية"},
-daily:{en:"Daily",ar:"يومية"}
+daily:{en:"Daily",ar:"يومية"},
+image:{en:"Images",ar:"صور"},
+pdf:{en:"PDF",ar:"PDF"},
+data:{en:"Data",ar:"بيانات"},
+design:{en:"Design",ar:"تصميم"},
+business:{en:"Business",ar:"أعمال"},
+social:{en:"Social",ar:"اجتماعي"},
+security:{en:"Security",ar:"أمان"},
+files:{en:"Files",ar:"ملفات"},
+media:{en:"Media",ar:"وسائط"}
 };
 const TOOLS = [
 {id:"prayer",cat:"islamic",en:["Prayer Times","Daily prayer times for any city worldwide."],ar:["مواقيت الصلاة","مواقيت الصلاة اليومية لأي مدينة في العالم."]},
@@ -418,7 +427,7 @@ function applyLang() {
 }
 function renderFilters() {
   const wrap = $("#filters"); wrap.innerHTML = "";
-  [["all", t().all]].concat(Object.keys(CATS).map((c) => [c, CATS[c][lang]])).forEach((pair) => {
+  [["all", t().all], ["fav", lang === "ar" ? "★ المفضلة" : "★ Favorites"], ["recent", lang === "ar" ? "الأخيرة" : "Recent"]].concat(Object.keys(CATS).map((c) => [c, CATS[c][lang]])).forEach((pair) => {
     const chip = el("button", "chip" + (activeCat === pair[0] ? " active" : ""), pair[1]);
     chip.type = "button";
     chip.addEventListener("click", () => { activeCat = pair[0]; renderFilters(); renderGrid(); });
@@ -429,16 +438,23 @@ function renderGrid() {
   const q = $("#search").value.trim().toLowerCase();
   const grid = $("#toolGrid"); grid.innerHTML = "";
   const list = TOOLS.filter((tool) => (activeCat === "all" || tool.cat === activeCat) && (!q || tool.en.join(" ").toLowerCase().includes(q) || tool.ar.join(" ").includes(q)));
-  list.forEach((tool) => {
+  const favs = JSON.parse(localStorage.getItem("toolnest-favs") || "[]");
+  const recents = JSON.parse(localStorage.getItem("toolnest-recent") || "[]");
+  const ordered = activeCat === "fav" ? list.filter((x) => favs.includes(x.id)) : activeCat === "recent" ? recents.map((id) => TOOLS.find((x) => x.id === id)).filter(Boolean).filter((x) => !q || x.en.join(" ").toLowerCase().includes(q) || x.ar.join(" ").includes(q)) : list;
+  ordered.forEach((tool) => {
     const card = el("button", "card");
-    card.append(el("div", "cat", CATS[tool.cat][lang] + " ✦"), el("h3", null, tool[lang][0]), el("p", null, tool[lang][1]), el("div", "open", t().open));
+    const star = el("span", "star", favs.includes(tool.id) ? "★" : "☆");
+    star.title = lang === "ar" ? "المفضلة" : "Favorite";
+    star.addEventListener("click", (e) => { e.stopPropagation(); const f = JSON.parse(localStorage.getItem("toolnest-favs") || "[]"); const i = f.indexOf(tool.id); if (i >= 0) f.splice(i, 1); else f.push(tool.id); localStorage.setItem("toolnest-favs", JSON.stringify(f)); renderGrid(); });
+    card.append(star, el("div", "cat", CATS[tool.cat][lang] + " ✦"), el("h3", null, tool[lang][0]), el("p", null, tool[lang][1]), el("div", "open", t().open));
     card.addEventListener("click", () => openTool(tool.id, true));
     grid.append(card);
   });
-  $("#noResults").classList.toggle("hidden", list.length > 0);
+  $("#noResults").classList.toggle("hidden", ordered.length > 0);
 }
 function openTool(id, scroll) {
   activeTool = id;
+  const rec = JSON.parse(localStorage.getItem("toolnest-recent") || "[]").filter((x) => x !== id); rec.unshift(id); localStorage.setItem("toolnest-recent", JSON.stringify(rec.slice(0, 12)));
   const tool = TOOLS.find((x) => x.id === id);
   $("#panelCat").textContent = CATS[tool.cat][lang] + " ✦";
   $("#panelTitle").textContent = tool[lang][0];

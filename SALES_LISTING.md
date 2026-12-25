@@ -1,20 +1,19 @@
-# For Sale: ToolNest — Huge Bilingual Online Tools Website (26 Tools, EN/AR)
+# For Sale: ToolNest — 126-Tool Bilingual Online Tools Website (EN/AR)
 
-ToolNest is a complete, ready-to-launch online tools website merging Islamic tools with calculators, text, developer and daily utilities — fully bilingual in English and Arabic with RTL support, a market most tools sites ignore.
+ToolNest is a complete, ready-to-launch tools platform: **126 working tools** across Islamic, images, PDF, data, developer, text, design, files, calculators, business, social, security, media and daily categories — fully bilingual English/Arabic with RTL, a market most tools sites ignore.
 
-## What's included
-- 26 working tools: prayer times (live API), qibla compass, Hijri converter, zakat, adhkar, tasbeeh, 99 Names, Ramadan countdown, BMI, age, percentage, loan/EMI, GPA, date difference, currency & unit converters, word counter, case converter, Markdown preview, JSON formatter, Base64, color converter, QR generator, password generator, random number, stopwatch/timer
-- Full EN/AR i18n with language toggle and dir switching
-- Search, category filters, per-tool deep links
-- SEO meta/Open Graph/JSON-LD, sitemap, robots
-- Ad slots ready for AdSense or similar
-- Clean design, fast single-page app, zero backend costs — deploy free on GitHub Pages (GitHub Actions workflow included)
+## Highlights
+- Image studio (compress/convert/crop/filters/watermark/favicon/palette), PDF merge/split/rotate/images-to-PDF, CSV/JSON data tools with charts
+- Developer suite: regex, JWT, hash, UUID, diff, SQL/YAML formatters, minifier, cron explainer
+- Business: printable invoices, receipts, quotes, margin/break-even/VAT calculators
+- Favorites, recent tools, universal search, per-tool deep links, ad slots ready
+- Zero backend: deploy free on GitHub Pages (Actions workflow included), files processed locally in the browser
 - Full source code and ownership transfer on sale
 
 ## Honest disclosure
 New project: no domain, traffic, revenue or users included. You bring the domain and marketing; the product is finished.
 
 ## Price
-Asking **$499**. Serious offers considered.
+Asking **$799**. Serious offers considered.
 
-<!-- INTERNAL: minimum accept $249. Do not publish this line. -->
+<!-- INTERNAL: minimum accept $399. Do not publish this line. -->
